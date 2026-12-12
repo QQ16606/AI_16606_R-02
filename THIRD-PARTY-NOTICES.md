@@ -27,7 +27,8 @@ Third-Party Notices for AI_16606
 由于该构建启用了 `--enable-gpl`，此 ffmpeg 二进制整体受 **GPL-3.0-or-later** 约束。
 按 GPL-3.0 第 6 条，分发本程序二进制时已同时提供其对应源码（即上述 ffmpeg 9.1 源码包）。
 
-GPL-3.0 完整文本见本仓库 [LICENSE](LICENSE)。
+GPL-3.0 完整文本见本仓库 [LICENSE](LICENSE)；FFmpeg 源码包内亦附有 `COPYING.GPLv3`
+（即 GPL 第 3 版全文，内容与 LICENSE 一致），以及 `COPYING.GPLv2`、`COPYING.LGPLv3` 等。
 
 ### 该 ffmpeg 构建内含的 GPL 组件
 
