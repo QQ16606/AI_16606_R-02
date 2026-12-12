@@ -167,6 +167,8 @@ Copyright (C) 2026 ZCQ_12088016606
 | rfd | 文件对话框 | MIT |
 | fast_image_resize | 缩放 | MIT / Apache-2.0 |
 
+各组件完整的版权归属与许可声明，见 **[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)**（含内嵌 ffmpeg 及其静态链接的 libx264/libx265/libxvid/libvidstab 的许可与源码地址）。
+
 ### 内嵌 ffmpeg 的 GPL 源码获取
 
 本程序内嵌的 ffmpeg 为 **GPL 构建**（`ffmpeg version 9.1-essentials_build-www.gyan.dev`，
