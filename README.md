@@ -173,7 +173,9 @@ Copyright (C) 2026 ZCQ_12088016606
 配置含 `--enable-gpl --enable-version3`，libavcodec 63.24.100）。按 GPL-3.0 第 6 条，
 分发本程序的二进制时须提供 **ffmpeg 本身**的对应源码，获取方式：
 
-- ffmpeg 9.1 官方源码包：<https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz>
+- **本仓库 Release 已随附源码包**：[`ffmpeg-9.1-source.tar.xz`](https://github.com/QQ16606/AI_16606_R-02/releases/download/v1.1.0/ffmpeg-9.1-source.tar.xz)
+  （12,557,532 字节，SHA-256 `1a4d394ae63d190a526cd052eb4415c156b5c5e2df37efab41a7de0b8fde2433`，解压后为 `ffmpeg-9.1/` 完整源码，含 `COPYING.GPLv3`）
+- 官方源码包：<https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz>
 - 构建方发布的对应源码：<https://www.gyan.dev/ffmpeg/builds/>（选 `9.1-essentials_build` 对应的源码包）
 
 本仓库提供的是 **AI_16606 自身的完整源码**（GPL-3.0-or-later），与 ffmpeg 源码相互独立、不可互相替代。
