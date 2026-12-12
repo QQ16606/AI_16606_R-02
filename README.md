@@ -159,7 +159,7 @@ Copyright (C) 2026 ZCQ_12088016606
 
 | 组件 | 用途 | 许可 |
 |---|---|---|
-| ffmpeg（gyan.dev essentials build） | 编码/封装/摄像头采集 | GPL v3（含 libx264 等 GPL 组件） |
+| ffmpeg（gyan.dev `9.1-essentials_build`） | 编码/封装/摄像头采集 | **GPL v3**（构建参数含 `--enable-gpl --enable-version3`，内置 libx264/libx265 等 GPL 组件） |
 | windows-capture | WGC 屏幕采集 | MIT |
 | egui / eframe | 界面 | MIT / Apache-2.0 |
 | windows（crate） | Win32 调用 | MIT / Apache-2.0 |
@@ -167,4 +167,13 @@ Copyright (C) 2026 ZCQ_12088016606
 | rfd | 文件对话框 | MIT |
 | fast_image_resize | 缩放 | MIT / Apache-2.0 |
 
-因内嵌的 ffmpeg 为 GPL 构建，分发本程序的二进制时需同时提供对应源码（本仓库即为对应源码）。
+### 内嵌 ffmpeg 的 GPL 源码获取
+
+本程序内嵌的 ffmpeg 为 **GPL 构建**（`ffmpeg version 9.1-essentials_build-www.gyan.dev`，
+配置含 `--enable-gpl --enable-version3`，libavcodec 63.24.100）。按 GPL-3.0 第 6 条，
+分发本程序的二进制时须提供 **ffmpeg 本身**的对应源码，获取方式：
+
+- ffmpeg 9.1 官方源码包：<https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz>
+- 构建方发布的对应源码：<https://www.gyan.dev/ffmpeg/builds/>（选 `9.1-essentials_build` 对应的源码包）
+
+本仓库提供的是 **AI_16606 自身的完整源码**（GPL-3.0-or-later），与 ffmpeg 源码相互独立、不可互相替代。
