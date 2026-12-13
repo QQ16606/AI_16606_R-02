@@ -167,7 +167,7 @@ Copyright (C) 2026 ZCQ_12088016606
 | rfd | 文件对话框 | MIT |
 | fast_image_resize | 缩放 | MIT / Apache-2.0 |
 
-各组件完整的版权归属与许可声明，见 **[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)**（含内嵌 ffmpeg 及其静态链接的 libx264/libx265/libxvid/libvidstab 的许可与源码地址）。
+各组件完整的版权归属与许可声明，见 **[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)**（含内嵌 ffmpeg 及其静态链接的 libx264 / libx265 / libxvid / libvidstab / librubberband 的确切版本与源码地址、该构建的完整 configure 参数）。
 
 ### 内嵌 ffmpeg 的 GPL 源码获取
 
@@ -176,8 +176,15 @@ Copyright (C) 2026 ZCQ_12088016606
 分发本程序的二进制时须提供 **ffmpeg 本身**的对应源码，获取方式：
 
 - **本仓库 Release 已随附源码包**：[`ffmpeg-9.1-source.tar.xz`](https://github.com/QQ16606/AI_16606_R-02/releases/download/v1.1.0/ffmpeg-9.1-source.tar.xz)
-  （12,557,532 字节，SHA-256 `1a4d394ae63d190a526cd052eb4415c156b5c5e2df37efab41a7de0b8fde2433`，解压后为 `ffmpeg-9.1/` 完整源码，含 `COPYING.GPLv3`）
-- 官方源码包：<https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz>
-- 构建方发布的对应源码：<https://www.gyan.dev/ffmpeg/builds/>（选 `9.1-essentials_build` 对应的源码包）
+  （12,360,400 字节，SHA-256 `a78078c511e2cce891d80f6122b46458f6c8b61b9f0cd830243acc45b9f22192`，
+  解压后为 `ffmpeg-9.1/` 完整源码（含 `COPYING.GPLv3`）+ `GYAN_BUILD_INFO/`：
+  实测 configure 参数、可复现构建脚本、外部库版本清单、构建方官方 README）
+- 上游构建点：<https://github.com/FFmpeg/FFmpeg/commit/74e4393595>（构建方 README 声明的对应源码提交）
+- 构建方信息：<https://www.gyan.dev/ffmpeg/builds/>
+
+> 注意：ffmpeg.org 的 vanilla `ffmpeg-9.1.tar.xz` **不能单独充当**对应源码——本程序内嵌的是
+> gyan.dev 的 essentials 构建，其 configure 参数（启用的外部库、静态链接、`--disable-autodetect`）
+> 与 vanilla 默认配置不同，用 vanilla 源码按默认参数编译不出等价二进制。构建方的差异全部体现在
+> configure 参数上，故已连同复现脚本一并收录在上面的源码包中（`GYAN_BUILD_INFO/`）。
 
 本仓库提供的是 **AI_16606 自身的完整源码**（GPL-3.0-or-later），与 ffmpeg 源码相互独立、不可互相替代。
